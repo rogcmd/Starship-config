@@ -6,7 +6,6 @@ $username\
 [](bg:text fg:subtext1)\
 $directory\
 $custom\
-$custom.git_email\
 $git_branch\
 $git_status\
 [](fg:text)\
@@ -35,10 +34,10 @@ truncation_symbol = "…/"
 "Developer" = "󰲋 "
 
 [custom.git_email]
-command = "git config user.email"
+command = "git config user.name"
 when = "git rev-parse --git-dir 2> /dev/null"
-format = "by [$output]($style) "
-style = "bright-yellow bold"
+format = "[by $output ]($style)"
+style = "bg:text fg:crust"
 
 [git_branch]
 symbol = ""
