@@ -60,6 +60,7 @@ vimcmd_replace_one_symbol = '[❮](bold fg:lavender)'
 vimcmd_replace_symbol = '[❮](bold fg:lavender)'
 vimcmd_visual_symbol = '[❮](bold fg:yellow)'
 
+[palettes.catppuccin_mocha]
 green = "#a6da95"
 yellow = "#eed49f"
 lavender = "#b7bdf8"
